@@ -1,8 +1,8 @@
 class Runnerctl < Formula
   desc "Manage ephemeral GitHub Actions runner pools on one Docker host"
   homepage "https://github.com/clroot/runnerctl"
-  url "https://github.com/clroot/runnerctl/archive/refs/tags/v0.4.6.tar.gz"
-  sha256 "1edeb9515e9faef2cdc2151df1bd1831d765c2f0ec3ac7f04dbf09948126f1db"
+  url "https://github.com/clroot/runnerctl/archive/refs/tags/v0.4.7.tar.gz"
+  sha256 "3f717234fa053a9865eb61ec7df635bde3e90edcbf832249bdbdc33237ec9098"
   license "MIT"
   head "https://github.com/clroot/runnerctl.git", branch: "main"
 
