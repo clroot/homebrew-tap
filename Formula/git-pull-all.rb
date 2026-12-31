@@ -1,8 +1,8 @@
 class GitPullAll < Formula
   desc "Pull every git repository below the current directory, in parallel"
   homepage "https://github.com/clroot/git-pull-all"
-  url "https://github.com/clroot/git-pull-all/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "67b3915c504046bff38cbd262e6ae66b141279d1d72a02f1b41f4d84fa544495"
+  url "https://github.com/clroot/git-pull-all/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "dbec740978f14348702d9639986bb936a4ae9ffae5d2b81a8fb22e7f61a9e46e"
   license "MIT"
   head "https://github.com/clroot/git-pull-all.git", branch: "main"
 
